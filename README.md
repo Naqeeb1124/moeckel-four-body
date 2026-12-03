@@ -40,7 +40,7 @@ Each run writes a record with the number of leaf boxes per verdict and the numbe
 
 | chart | boxes | time |
 |---|---:|---:|
-| GPU bulk | 453,688 | 1 min |
+| GPU bulk | 453,688 | 52 s |
 | CPU bulk | 174,996 | 86 min |
 | collision A | 14,004 | 25 min |
 | collision C | 1,116 | 1 min |
@@ -81,11 +81,12 @@ tests/
 lean/               Lean 4 proofs for the instability certificate
 results/certificates/n4/            records of the seven covers and the 256-bit reruns
 results/certificates/concave_kites.json
+paper/              the paper
 ```
 
 ## License
 
-Code: MIT (see `LICENSE`). The paper PDF is licensed under CC BY 4.0.
+Code: MIT (see `LICENSE`). The paper PDF is licensed under CC BY 4.0 (see `paper/LICENSE`).
 
 ## Citation
 
