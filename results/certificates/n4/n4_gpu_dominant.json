@@ -1,0 +1,27 @@
+{
+ "chart": "dominant",
+ "totals": {
+  "domain": 4997,
+  "edges": 1273,
+  "dziobek": 4301,
+  "p1-zone": 961,
+  "bottom:no-cc": 2488,
+  "bottom:outside": 410,
+  "outside": 1455,
+  "no-cc": 24793,
+  "bottom:p0/rho^2<0": 357,
+  "p0<0": 10348,
+  "p3<0": 72,
+  "p2<0": 2795,
+  "bottom:p1/rho<0": 772,
+  "p1<0": 5331
+ },
+ "unresolved": 0,
+ "rounds": 16,
+ "seconds": 641,
+ "precision_cpu": 128,
+ "tm_degree": 2,
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "trig": "arb",
+ "tf32": false
+}

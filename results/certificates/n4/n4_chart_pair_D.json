@@ -1,0 +1,17 @@
+{
+ "chart": "pair_D",
+ "totals": {
+  "edges": 624,
+  "domain": 152,
+  "wedge": 397,
+  "no-cc": 219,
+  "p2<0": 560,
+  "dziobek": 76,
+  "p1<0": 135,
+  "p0<0": 143
+ },
+ "unresolved": [],
+ "rounds": 18,
+ "seconds": 139,
+ "precision": 128
+}

@@ -1,0 +1,20 @@
+{
+ "chart": "bulk",
+ "totals": {
+  "domain": 10031,
+  "edges": 11792,
+  "dziobek": 72188,
+  "p3<0": 4527,
+  "no-cc": 15174,
+  "p2<0": 12872,
+  "outside": 866,
+  "p0<0": 35054,
+  "zone-S": 8018,
+  "zone-C": 4222,
+  "p1<0": 252
+ },
+ "unresolved": [],
+ "rounds": 47,
+ "seconds": 5145,
+ "precision": 128
+}

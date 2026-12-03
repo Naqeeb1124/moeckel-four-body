@@ -1,0 +1,25 @@
+{
+ "chart": "p1_t",
+ "totals": {
+  "blowup:domain": 8648,
+  "blowup:dziobek": 171,
+  "blowup:no-cc": 81134,
+  "blowup:outside": 3150,
+  "no-cc": 1142,
+  "domain": 1204,
+  "outside": 203,
+  "p1/rho<0": 762,
+  "blowup:p1<0": 26999,
+  "blowup:p2<0": 39352,
+  "blowup:p0<0": 7725,
+  "blowup:disc<0": 4159
+ },
+ "unresolved": 0,
+ "rounds": 15,
+ "seconds": 1468,
+ "precision_cpu": 128,
+ "tm_degree": 2,
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "trig": "arb",
+ "tf32": false
+}

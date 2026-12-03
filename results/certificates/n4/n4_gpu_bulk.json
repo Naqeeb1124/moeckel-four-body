@@ -1,0 +1,23 @@
+{
+ "chart": "bulk",
+ "totals": {
+  "domain": 17942,
+  "edges": 6993,
+  "dziobek": 133798,
+  "outside": 894,
+  "zone-S": 26061,
+  "p0<0": 148025,
+  "p2<0": 46215,
+  "p3<0": 19247,
+  "zone-C": 6448,
+  "no-cc": 48065
+ },
+ "unresolved": 0,
+ "rounds": 29,
+ "seconds": 52,
+ "precision_cpu": 128,
+ "tm_degree": 1,
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "trig": "arb",
+ "tf32": false
+}

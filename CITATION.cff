@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "moeckel-four-body: code and certificates for Moeckel's conjecture for four bodies"
+type: software
+authors:
+  - family-names: Alnaqeeb
+    given-names: Abdelrahman
+    affiliation: "University of Science and Technology, Zewail City"
+repository-code: "https://github.com/Naqeeb1124/moeckel-four-body"
+license: MIT
+version: "1.0"
+preferred-citation:
+  type: article
+  title: "Concave four-body relative equilibria are unstable, and Moeckel's conjecture holds for four bodies"
+  authors:
+    - family-names: Alnaqeeb
+      given-names: Abdelrahman
+      affiliation: "University of Science and Technology, Zewail City"
+  year: 2026
+  status: preprint

@@ -1,0 +1,17 @@
+{
+ "chart": "pair_A",
+ "totals": {
+  "edges": 2413,
+  "domain": 450,
+  "wedge": 995,
+  "no-cc": 8352,
+  "p2<0": 1505,
+  "p3<0": 133,
+  "p0<0": 6,
+  "outside": 150
+ },
+ "unresolved": [],
+ "rounds": 19,
+ "seconds": 1495,
+ "precision": 128
+}
