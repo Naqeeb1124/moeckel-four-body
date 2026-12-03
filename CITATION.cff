@@ -6,6 +6,8 @@ authors:
   - family-names: Alnaqeeb
     given-names: Abdelrahman
     affiliation: "University of Science and Technology, Zewail City"
+    orcid: "https://orcid.org/0009-0001-2983-8320"
+doi: 10.5281/zenodo.24788481
 repository-code: "https://github.com/Naqeeb1124/moeckel-four-body"
 license: MIT
 version: "1.0"
@@ -16,5 +18,7 @@ preferred-citation:
     - family-names: Alnaqeeb
       given-names: Abdelrahman
       affiliation: "University of Science and Technology, Zewail City"
+      orcid: "https://orcid.org/0009-0001-2983-8320"
+  doi: 10.5281/zenodo.24788415
   year: 2026
   status: preprint

@@ -4,7 +4,7 @@ Code and certificate records for the paper *Concave four-body relative equilibri
 
 The paper proves that no concave planar four-body central configuration, for any positive masses, generates a spectrally stable relative equilibrium. With Tomar's theorem that every convex four-body central configuration is a nondegenerate minimum of the potential, this gives Moeckel's conjecture for four bodies. The proof is computer assisted: hand-proved lemmas reduce the theorem to inequalities on boxes in seven compact charts, and this code verifies them in rigorous interval and Taylor-model arithmetic (Arb through python-flint on the CPU, outward-rounded IEEE double intervals on the GPU).
 
-Paper: [paper/moeckel_four_body.pdf](paper/moeckel_four_body.pdf). Appendix A maps each lemma and section to the code.
+Paper: [paper/moeckel_four_body.pdf](paper/moeckel_four_body.pdf), archived at [doi:10.5281/zenodo.24788415](https://doi.org/10.5281/zenodo.24788415). Appendix A maps each lemma and section to the code. This code is archived at [doi:10.5281/zenodo.24788481](https://doi.org/10.5281/zenodo.24788481).
 
 ## Requirements
 
@@ -89,4 +89,6 @@ Code: MIT (see `LICENSE`). The paper PDF is licensed under CC BY 4.0.
 
 ## Citation
 
-See `CITATION.cff`.
+A. Alnaqeeb, *Concave four-body relative equilibria are unstable, and Moeckel's conjecture holds for four bodies*, preprint (2026), doi:10.5281/zenodo.24788415.
+
+Code: A. Alnaqeeb, *moeckel-four-body* v1.0 (2026), doi:10.5281/zenodo.24788481. See `CITATION.cff`.
